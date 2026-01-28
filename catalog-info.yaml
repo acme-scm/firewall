@@ -1,0 +1,20 @@
+---
+apiVersion: backstage.io/v1alpha1
+kind: Component
+metadata:
+  name: acmescm.myfirewallcollection
+  description: Firewall playbook
+  tags:
+    - ansible
+    - playbook
+  annotations:
+    backstage.io/techdocs-ref: dir:.
+    github.com/project-slug: acme-scm/firewall
+  links:
+    - url: https://devspaces.apps.rm3.7wse.p1.openshiftapps.com/#https://github.com/acme-scm/firewall
+      title: Open Ansible project in OpenShift Dev Spaces
+      icon: web
+spec:
+  type: playbook-project
+  lifecycle: production
+  owner: craig-br
